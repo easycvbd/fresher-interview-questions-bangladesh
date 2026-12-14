@@ -1,52 +1,40 @@
-# 🌱 Fresher Interview Questions Bangladesh — Easy CV BD | ফ্রেশার ইন্টারভিউ প্রশ্ন ও টিপস
+# Fresher Interview Questions Bangladesh — ফ্রেশার ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+অভিজ্ঞতা ছাড়া প্রথম চাকরির ভাইভায় নিয়োগকর্তা দেখেন **শেখার আগ্রহ, যোগাযোগ দক্ষতা** আর internship বা project থেকে কী শিখেছেন। এই পেজে **fresher viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Fresher interview questions and viva tips for Bangladesh** by Easy CV BD — sample questions for first-job candidates with no experience.
+👉 **[লাইভ fresher প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/fresher-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**Easy CV BD-এর বাংলাদেশের ফ্রেশার ইন্টারভিউ প্রশ্ন ও ভাইভা টিপস** — অভিজ্ঞতা ছাড়া প্রথম চাকরির প্রার্থীদের নমুনা প্রশ্ন।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> ✅ Public demo/SEO guide only — README only, sample questions only, no source code, no full dump. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, শুধু নমুনা প্রশ্ন, সোর্স কোড নেই।
+1. Tell us about yourself.
+2. Why should we hire you as a fresher?
+3. What are your strengths and weaknesses?
+4. What did you learn from internship/projects?
+5. Where do you see yourself in 5 years?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live fresher interview questions / লাইভ ফ্রেশার ইন্টারভিউ প্রশ্ন | https://easycvbd.com/interview-question-generator/fresher-interview-questions.php |
-| 🎤 All interview categories / সব ইন্টারভিউ ক্যাটাগরি | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- **১ মিনিটের আত্মপরিচয়** — শিক্ষা, skill ও লক্ষ্য সংক্ষেপে সাজিয়ে অনুশীলন করুন
+- **কোম্পানি ও পদ** — প্রতিষ্ঠানটি কী করে এবং পদের দায়িত্ব কী, জেনে যান
+- **Internship ও project** — কী করেছেন, কোন tool ব্যবহার করেছেন, ফলাফল কী
+- **শক্তি ও দুর্বলতা** — বাস্তব উদাহরণসহ, দুর্বলতা কাটানোর চেষ্টাসহ
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Tell us about yourself. | আপনার সম্পর্কে বলুন। |
-| 2 | Why should we hire you as a fresher? | ফ্রেশার হিসেবে কেন আপনাকে নেব? |
-| 3 | What are your strengths and weaknesses? | আপনার শক্তি ও দুর্বলতা কী? |
-| 4 | What did you learn from internship/projects? | ইন্টার্নশিপ/প্রজেক্ট থেকে কী শিখেছেন? |
-| 5 | Where do you see yourself in 5 years? | ৫ বছর পর নিজেকে কোথায় দেখেন? |
+- ফরমাল পোশাকে আগে পৌঁছান, ভদ্রভাবে শুভেচ্ছা দিন
+- না জানলে স্বীকার করুন; শেখার আগ্রহ দেখান
+- সংক্ষেপে, পরিষ্কার ও আত্মবিশ্বাসের সঙ্গে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Prepare a 1-minute self-introduction | ১ মিনিটের আত্মপরিচয় তৈরি করুন |
-| Know the company and job duties | কোম্পানি ও পদের দায়িত্ব জানুন |
-| Formal dress, arrive early, be polite | ফরমাল পোশাক, আগে পৌঁছান, ভদ্র হোন |
-| Answer short, clear and confident | সংক্ষেপে, পরিষ্কার ও আত্মবিশ্বাসে উত্তর দিন |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ fresher category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[Fresher CV Format](https://github.com/easycvbd/fresher-cv-format) দেখে [CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`fresher interview questions bangladesh` · `fresher viva bd` · `ফ্রেশার ইন্টারভিউ প্রশ্ন` · `প্রথম চাকরির ভাইভা` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| More questions? | আরও প্রশ্ন? | ✅ Open the live category page. / লাইভ ক্যাটাগরি পেজ খুলুন। |
-| No experience? | অভিজ্ঞতা নেই? | ✅ Highlight education/skills. / শিক্ষা/দক্ষতা তুলে ধরুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — fresher interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
